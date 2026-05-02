@@ -32,7 +32,7 @@ export const HomePage = () => (
           initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.1 }}
           className="inline-block py-1 px-3 rounded-full bg-amber-500/20 text-amber-400 font-semibold text-sm mb-6 border border-amber-500/30"
         >
-          Welcome to {SCHOOL_INFO.name}
+          Welcome to Greenfield  Academy
         </motion.span>
         <motion.h1 
           initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.2 }}
@@ -48,7 +48,7 @@ export const HomePage = () => (
         </motion.p>
         <motion.div 
           initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.4 }}
-          className="flex  flex-row flex-wrap items-center max-sm:justify-between sm:justify-center gap-2 sm:gap-4"
+          className="flex  flex-row flex-wrap items-center max-sm:justify-between sm:justify-center gap-1 sm:gap-4"
         >
            <a href="#admissions">
           <Button variant="secondary" className="w-full sm:w-auto">
